@@ -1,7 +1,6 @@
-[![Typing SVG](https://typewriter-orpin.vercel.app/typewriter/?font=Fira+Code&duration=4000&pause=1000&color=00FFF4&background=FFFFFF00&center=false&width=435&lines=OL%C3%81!+SEJAM+BEM-VINDOS+AO+MEU+GITHUB!;HELLO!+WELCOME+TO+MY+GITHUB!)](https://github.com/DannyAlas)
 
 <h3 align="center">
-   • Student Science Computing • 
+   • Student Science Computing and Intern in F1rst Digital Services • 
 </h3>
 
 ## &nbsp;About Me
